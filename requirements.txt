@@ -1,0 +1,20 @@
+# Core orchestration
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# MCP server / tooling
+mcp>=1.2.0
+
+# Data access
+pandas>=2.0.0
+
+# Semantic search + embeddings
+faiss-cpu>=1.8.0
+sentence-transformers>=2.6.0
+numpy>=1.24.0
+
+# Optional graph backend (Agent 2 enrichment)
+neo4j>=5.0.0
+
+# Testing
+pytest>=8.0.0

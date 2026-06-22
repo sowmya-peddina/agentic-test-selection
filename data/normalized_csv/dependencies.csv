@@ -1,0 +1,11 @@
+file_path,depends_on
+hci_repo_structure/src/backup/backup_service.py,
+hci_repo_structure/src/cluster/cluster_service.py,
+hci_repo_structure/src/compute/compute_service.py,
+hci_repo_structure/src/hypervisor/hypervisor_service.py,
+hci_repo_structure/src/lifecycle/lifecycle_service.py,
+hci_repo_structure/src/management/management_service.py,
+hci_repo_structure/src/network/network_service.py,
+hci_repo_structure/src/performance/performance_service.py,
+hci_repo_structure/src/security/security_service.py,
+hci_repo_structure/src/storage/storage_service.py,

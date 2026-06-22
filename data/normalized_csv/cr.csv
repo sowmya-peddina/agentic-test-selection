@@ -1,0 +1,2 @@
+cr_id,title,description,changed_files,jira_refs,author
+CR-1001,Update Backup service behaviour,Changes to the Backup service module that may affect related HCI behaviour.,hci_repo_structure/src/backup/backup_service.py;hci_repo_structure/src/cluster/cluster_service.py,JIRA-1001,demo

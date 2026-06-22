@@ -1,0 +1,11 @@
+file_path,summary,feature,functions
+hci_repo_structure/src/backup/backup_service.py,backup service,Backup,BackupService
+hci_repo_structure/src/cluster/cluster_service.py,cluster service,Cluster,ClusterService
+hci_repo_structure/src/compute/compute_service.py,compute service,Compute,ComputeService
+hci_repo_structure/src/hypervisor/hypervisor_service.py,hypervisor service,Hypervisor,HypervisorService
+hci_repo_structure/src/lifecycle/lifecycle_service.py,lifecycle service,Lifecycle,LifecycleService
+hci_repo_structure/src/management/management_service.py,management service,Management,ManagementService
+hci_repo_structure/src/network/network_service.py,network service,Network,NetworkService
+hci_repo_structure/src/performance/performance_service.py,performance service,Performance,PerformanceService
+hci_repo_structure/src/security/security_service.py,security service,Security,SecurityService
+hci_repo_structure/src/storage/storage_service.py,storage service,Storage,StorageService

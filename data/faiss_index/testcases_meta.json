@@ -1,0 +1,72 @@
+[
+  {
+    "testcase_id": "TC-backup-test_backup",
+    "title": "test for backup",
+    "description": "Backup tests covering: test_backup",
+    "feature": "Backup",
+    "file_path": "hci_repo_structure/tests/backup/test_backup.py"
+  },
+  {
+    "testcase_id": "TC-cluster-test_cluster",
+    "title": "test for cluster",
+    "description": "Cluster tests covering: test_cluster",
+    "feature": "Cluster",
+    "file_path": "hci_repo_structure/tests/cluster/test_cluster.py"
+  },
+  {
+    "testcase_id": "TC-compute-test_compute",
+    "title": "test for compute",
+    "description": "Compute tests covering: test_compute",
+    "feature": "Compute",
+    "file_path": "hci_repo_structure/tests/compute/test_compute.py"
+  },
+  {
+    "testcase_id": "TC-hypervisor-test_hypervisor",
+    "title": "test for hypervisor",
+    "description": "Hypervisor tests covering: test_hypervisor",
+    "feature": "Hypervisor",
+    "file_path": "hci_repo_structure/tests/hypervisor/test_hypervisor.py"
+  },
+  {
+    "testcase_id": "TC-lifecycle-test_lifecycle",
+    "title": "test for lifecycle",
+    "description": "Lifecycle tests covering: test_lifecycle",
+    "feature": "Lifecycle",
+    "file_path": "hci_repo_structure/tests/lifecycle/test_lifecycle.py"
+  },
+  {
+    "testcase_id": "TC-management-test_management",
+    "title": "test for management",
+    "description": "Management tests covering: test_management",
+    "feature": "Management",
+    "file_path": "hci_repo_structure/tests/management/test_management.py"
+  },
+  {
+    "testcase_id": "TC-network-test_network",
+    "title": "test for network",
+    "description": "Network tests covering: test_network",
+    "feature": "Network",
+    "file_path": "hci_repo_structure/tests/network/test_network.py"
+  },
+  {
+    "testcase_id": "TC-performance-test_performance",
+    "title": "test for performance",
+    "description": "Performance tests covering: test_performance",
+    "feature": "Performance",
+    "file_path": "hci_repo_structure/tests/performance/test_performance.py"
+  },
+  {
+    "testcase_id": "TC-security-test_security",
+    "title": "test for security",
+    "description": "Security tests covering: test_security",
+    "feature": "Security",
+    "file_path": "hci_repo_structure/tests/security/test_security.py"
+  },
+  {
+    "testcase_id": "TC-storage-test_storage",
+    "title": "test for storage",
+    "description": "Storage tests covering: test_storage",
+    "feature": "Storage",
+    "file_path": "hci_repo_structure/tests/storage/test_storage.py"
+  }
+]
